@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.30.20 (2026-11-29)
+
+- 元忆 pin 升到 `1.0.3`：SKILL 第 0 步明确 PATH、随包 `bin/yotta-memory.js`、精确版本 npx 与确认后全局安装的解析顺序。
+- `skills.json`、`references/skill-list.md`、`skill-manifest.json`、CLI / MCP `VERSION` 同步；scan-policy 在候选阶段按元忆 LF 包重新绑定。
+- 元阁命令、参数、安装流程与清单结构不变。
+
 ## v0.30.19 (2026-11-29)
 
 - 同步 B2a + B3a 合并批：元谨 / 元忆 / 元真 / 元引 / 元规的新版本 pin 与说明。
