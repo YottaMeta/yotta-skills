@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.30.22 (2026-12-12)
+
+- 元忆 pin 升到 `1.0.6`：同步 `forget --dry-run` 纯预览修复与 `.trash` 同 owner / 同类型序号高水位。
+- `skills.json`、`references/skill-list.md`、`skill-manifest.json`、CLI / MCP `VERSION` 同步；`scan-policy.json` 按元忆 `1.0.6` 候选包重新绑定 treeHash。
+- 安装命令、参数与边界不变。
+
 ## v0.30.21 (2026-12-06)
 
 - 元忆 pin 升到 `1.0.5`，同步 T-2 结构与可靠性批（工具数量一致性测试、Node 薄包装安装器、`doctor --quick`、CHANGELOG 归档）。
