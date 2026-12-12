@@ -210,9 +210,9 @@
     },
     "yotta-memory": {
       "version": "1.0.6",
-      "treeHash": "sha256:1ce5751fc4f9c2c92683d733cf17b5c96da19c573e1b927d022da5fed6ef0646",
+      "treeHash": "sha256:ba33dff0f64797d9ce9b662c8c5356af4111770147714d1664fe38f4ec0ff570",
       "files": 22,
-      "bytes": 1312736,
+      "bytes": 1312363,
       "mode": "strict",
       "exceptions": [
         {
